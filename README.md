@@ -8,6 +8,4 @@ Traditional novel view synthesis methods heavily rely on external camera pose es
 
 ## Demo
 
-[![CF-3DGS (left) and JOGS (right) on selected scenes](assets/preview.gif)](assets/jogs.mp4)
-
-[Watch the full demo (36 seconds)](assets/jogs.mp4)
+https://github.com/user-attachments/assets/e8ebd829-c2fb-4274-a3d4-27d51c15745c
