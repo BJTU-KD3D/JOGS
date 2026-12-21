@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JOGS: Joint Optimization of Pose Estimation and 3D Gaussian Splatting</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#fafbf9;color:#192c35;font:17px/1.65 system-ui,sans-serif}
+main{width:min(94%,1050px);margin:0 auto;padding:clamp(30px,5vw,64px) 0}
+h1,h2,p{margin:0}
+h1{font-size:clamp(28px,4vw,46px);line-height:1.16;letter-spacing:-.036em;text-align:center;text-wrap:balance;font-weight:680}
+h1 span{color:#08685e}
+h2{text-align:center;font-size:clamp(22px,3vw,27px);line-height:1.25;letter-spacing:-.025em;margin:32px auto 14px}
+p{max-width:900px;margin:auto;text-wrap:pretty}
+.status{color:#08685e;font-weight:650;text-align:center;margin:22px auto 0}
+video{width:100%;aspect-ratio:1600/672;display:block;border-radius:10px;background:#0e1924}
+@media(max-width:680px){main{width:91%}p{font-size:16px}h2{margin-top:24px}}
+</style>
+</head>
+<body>
+<main>
+<h1><span>JOGS:</span> Joint Optimization of Pose Estimation and 3D Gaussian Splatting</h1>
+<h2>Abstract</h2>
+<p>Traditional novel view synthesis methods heavily rely on external camera pose estimation tools such as COLMAP, which often introduce computational bottlenecks and propagate errors. To address these challenges, we propose a unified framework that jointly optimizes 3D Gaussian points and camera poses without requiring pre-calibrated inputs. Our approach iteratively refines 3D Gaussian parameters and updates camera poses through a novel co-optimization strategy, ensuring simultaneous improvements in scene reconstruction fidelity and pose estimation accuracy. The key innovation lies in decoupling the joint optimization into two interleaved phases: first, updating 3D Gaussian parameters via differentiable rendering with fixed poses, and second, refining camera poses using a customized 3D optical flow algorithm that incorporates geometric and photometric constraints. This formulation progressively reduces projection errors, particularly in challenging scenarios with large viewpoint variations and sparse feature distributions, where traditional methods struggle. Extensive evaluations on multiple datasets demonstrate that our approach significantly outperforms existing COLMAP-free techniques in reconstruction quality, and also surpasses the standard COLMAP-based baseline in general.</p>
+<p class="status">Code coming soon.</p>
+<h2>Demo</h2>
+<video aria-label="CF-3DGS on the left and JOGS on the right in six selected scenes" controls playsinline preload="metadata" poster="assets/poster.jpg">
+<source src="assets/jogs.mp4" type="video/mp4">
+<a href="assets/jogs.mp4">Watch the demo</a>
+</video>
+</main>
+</body>
+</html>
